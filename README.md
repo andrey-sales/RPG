@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/thumbnail.png" alt="RPG - Trabalho 3 de Desenvolvimento Mobile Android" width="100%">
+</p>
+
 ## Entrega do Trabalho de Desenvolvimento Mobile Android
 
 Olá Professor Jason, sinto muito pelo atraso da entrega. Não pude faze-la dentro do prazo realmente, mas deixarei os resultados do projeto aqui no github.
